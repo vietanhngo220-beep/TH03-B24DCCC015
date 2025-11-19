@@ -1,0 +1,76 @@
+.product-form {
+  background-color: #ffffff; /* Sáng, trung tính */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08); /* Shadow mềm hơn */
+  border-radius: 12px; /* Bo tròn đẹp */
+  padding: 30px 25px;
+  border: 1px solid #e0e0e0;
+  max-width: 500px; /* Giới hạn chiều rộng */
+  margin: 0 auto; /* Canh giữa */
+  transition: all 0.3s ease;
+}
+
+.product-form:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12); /* Hover nhẹ */
+}
+
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #1f2937; /* Màu chữ tối hơn, dễ đọc */
+  margin-bottom: 6px;
+  font-size: 0.95em;
+}
+
+.form-control,
+.form-select,
+textarea.form-control {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db; /* Màu xám nhạt */
+  font-size: 1em;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea.form-control:focus {
+  outline: none;
+  border-color: #2563eb; /* Màu primary */
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+textarea.form-control {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.submit-button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px 0;
+  font-size: 1.05em;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #2563eb; /* Primary màu xanh */
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit-button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* Lỗi hiển thị */
+.text-danger {
+  color: #dc2626;
+  font-size: 0.875em;
+  margin-top: 4px;
+}

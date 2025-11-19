@@ -1,0 +1,58 @@
+.product-card {
+  background-color: #ffffff; /* Sáng hơn, trung tính */
+  padding: 20px;
+  height: 100%;
+  border: 1px solid #e0e0e0; /* Nhẹ hơn */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 12px; /* Bo tròn đẹp */
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-card:hover {
+  transform: translateY(-5px) scale(1.02); /* Nhẹ nâng + scale */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-color: #1d4ed8; /* Màu primary đẹp hơn */
+}
+
+.card-title {
+  color: #1d4ed8; /* Màu primary tươi */
+  font-size: 1.4em;
+  font-weight: 600;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.card-description {
+  color: #4b5563; /* Màu chữ xám đậm */
+  font-size: 0.95em;
+  margin-bottom: 16px;
+  flex-grow: 1;
+}
+
+.card-price {
+  color: #16a34a; /* Màu xanh cho giá */
+  font-weight: 700;
+  font-size: 1.1em;
+  margin-bottom: 12px;
+}
+
+.product-card-btn {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 10px 20px;
+  background-color: #1d4ed8; /* primary */
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.product-card-btn:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px);
+}

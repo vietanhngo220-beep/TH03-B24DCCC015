@@ -1,0 +1,128 @@
+.page-title {
+  color: var(--color-primary);
+  font-size: 2em;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.filter-controls-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  margin-bottom: 35px;
+  background-color: var(--color-surface);
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border-radius: var(--border-radius);
+}
+
+.filter-input,
+.filter-select {
+  flex: 1 1 200px;
+}
+
+.product-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.no-products-found {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.alert-info {
+  /* src/pages/HomePage.css */
+
+  /* Tiêu đề trang */
+  .page-title {
+    color: #2563eb; /* Primary màu xanh */
+    font-size: 2.2em;
+    font-weight: 700;
+    margin-bottom: 35px;
+    text-align: center;
+  }
+
+  /* Thanh lọc & tìm kiếm */
+  .filter-controls-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 40px;
+    background-color: #ffffff; /* Trắng sáng */
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    transition: box-shadow 0.3s ease;
+  }
+
+  .filter-controls-group:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  }
+
+  .filter-input,
+  .filter-select {
+    flex: 1 1 200px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 1em;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .filter-input:focus,
+  .filter-select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+  }
+
+  /* Lưới danh sách sản phẩm */
+  .product-list-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+  }
+
+  /* Khi không tìm thấy sản phẩm */
+  .no-products-found {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 40px;
+  }
+
+  .alert-info {
+    padding: 15px 25px;
+    background-color: #e9f7fe;
+    color: #2563eb;
+    border: 1px solid #b8daff;
+    border-radius: 10px;
+    display: inline-block;
+    font-weight: 500;
+    font-size: 1em;
+  }
+
+  /* Responsive: thu nhỏ màn hình */
+  @media (max-width: 768px) {
+    .filter-controls-group {
+      flex-direction: column;
+    }
+    .filter-input,
+    .filter-select {
+      width: 100%;
+    }
+  }
+
+  padding: 15px;
+  background-color: #e9f7fe;
+  color: var(--color-primary);
+  border: 1px solid #b8daff;
+  border-radius: var(--border-radius);
+  display: inline-block;
+}
